@@ -2,17 +2,64 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Árvore genealógica do Tiago</title>
-<style>body{font-family:system-ui,sans-serif;margin:0;background:#f6f8fa;color:#1f2328}main{max-width:960px;margin:auto;padding:40px 20px;text-align:center}.nivel{display:flex;justify-content:center;gap:16px;flex-wrap:wrap;margin:18px 0}.pessoa{background:#fff;border:1px solid #d0d7de;border-radius:12px;padding:16px 22px;min-width:150px}.destaque{border-color:#0969da;font-weight:700}</style>
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="description" content="Árvore genealógica compartilhável do Tiago">
+<meta name="theme-color" content="#07130f">
+<title>Árvore Genealógica do Tiago</title>
+<style>
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,sans-serif;background:#07130f;color:#f4f1e8}
+a{color:inherit}.hero{min-height:92svh;padding:max(24px,env(safe-area-inset-top)) 20px 70px;display:grid;place-items:center;text-align:center;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 10%,#2d6a4f88,transparent 35%),radial-gradient(circle at 85% 20%,#d4af3766,transparent 30%),linear-gradient(160deg,#07130f,#10261d 55%,#07130f)}
+.hero:before{content:"🌳";position:absolute;font-size:min(62vw,520px);opacity:.08;filter:blur(1px)}
+.eyebrow{letter-spacing:.28em;text-transform:uppercase;color:#d8c27a;font-size:.75rem;font-weight:700}h1{font-family:Georgia,serif;font-size:clamp(2.7rem,10vw,6.5rem);line-height:.95;margin:.25em 0}h1 em{color:#d8c27a}.lead{max-width:680px;margin:auto;color:#d9e2dc;font-size:clamp(1rem,3vw,1.25rem);line-height:1.65}.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:28px}.btn{border:1px solid #ffffff33;background:#ffffff14;color:#fff;padding:14px 20px;border-radius:999px;font-weight:700;cursor:pointer;backdrop-filter:blur(12px);text-decoration:none}.btn.primary{background:linear-gradient(135deg,#d8c27a,#b98a2f);color:#161006;border:0}.stats{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:34px}.stat{background:#ffffff10;border:1px solid #ffffff22;border-radius:18px;padding:14px 18px;min-width:112px}.stat b{display:block;font-size:1.5rem;color:#fff}.stat span{font-size:.78rem;color:#cbd5cf}
+.toolbar{position:sticky;top:0;z-index:20;background:#07130fe8;backdrop-filter:blur(18px);border-block:1px solid #ffffff18;padding:14px 16px}.toolbar-in{max-width:1120px;margin:auto;display:grid;gap:12px}.search{width:100%;padding:15px 18px;border-radius:16px;border:1px solid #ffffff2b;background:#ffffff10;color:#fff;font-size:1rem}.chips{display:flex;gap:8px;overflow:auto;padding-bottom:2px;scrollbar-width:none}.chip{white-space:nowrap;border:1px solid #ffffff2b;background:transparent;color:#e8eee9;padding:10px 14px;border-radius:999px;cursor:pointer}.chip[aria-pressed=true]{background:#d8c27a;color:#161006;font-weight:800}
+main{max-width:1120px;margin:auto;padding:36px 16px 110px}.gen{margin:0 0 54px}.gen-head{display:flex;align-items:end;justify-content:space-between;gap:16px;margin-bottom:18px}.gen h2{font-family:Georgia,serif;font-size:clamp(1.7rem,6vw,2.7rem);margin:0}.gen p{color:#aebbb2;margin:6px 0 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:16px}.card{position:relative;text-align:left;border:1px solid #ffffff1f;background:linear-gradient(160deg,#ffffff14,#ffffff07);color:inherit;border-radius:24px;padding:22px;cursor:pointer;transition:.25s;overflow:hidden}.card:hover,.card:focus-visible{transform:translateY(-4px);border-color:#d8c27a;outline:none}.avatar{width:64px;height:64px;border-radius:50%;display:grid;place-items:center;font-family:Georgia,serif;font-size:1.5rem;background:linear-gradient(135deg,#2d6a4f,#d8c27a);color:#fff;margin-bottom:16px}.card h3{margin:0 0 6px;font-size:1.2rem}.role{color:#d8c27a;font-weight:700;font-size:.82rem;text-transform:uppercase;letter-spacing:.12em}.note{color:#c4cfc7;line-height:1.55}.badge{position:absolute;top:16px;right:16px;background:#d8c27a;color:#161006;border-radius:999px;padding:5px 9px;font-size:.72rem;font-weight:800}.empty{display:none;text-align:center;color:#c4cfc7;padding:44px;border:1px dashed #ffffff33;border-radius:24px}
+.timeline{display:grid;gap:14px}.event{display:grid;grid-template-columns:86px 1fr;gap:16px;background:#ffffff0d;border:1px solid #ffffff1c;border-radius:20px;padding:18px}.event b{color:#d8c27a}footer{text-align:center;color:#9fb0a4;padding:30px 18px 110px}.bottom{position:fixed;left:12px;right:12px;bottom:max(12px,env(safe-area-inset-bottom));z-index:30;display:flex;justify-content:space-around;background:#0d2018e8;backdrop-filter:blur(18px);border:1px solid #ffffff22;border-radius:22px;padding:10px}.bottom a{text-decoration:none;font-size:.78rem;text-align:center;color:#e8eee9}.bottom span{display:block;font-size:1.2rem}
+dialog{border:0;border-radius:26px;max-width:min(520px,92vw);padding:0;background:#10261d;color:#f4f1e8;box-shadow:0 30px 90px #000a}dialog::backdrop{background:#000a;backdrop-filter:blur(6px)}.modal{padding:28px}.close{float:right;border:0;background:#ffffff18;color:#fff;width:40px;height:40px;border-radius:50%;font-size:1.2rem;cursor:pointer}
+@media(min-width:760px){.bottom{display:none}main{padding-bottom:60px}footer{padding-bottom:40px}.toolbar-in{grid-template-columns:1fr auto;align-items:center}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
 </head>
-<body><main>
-<h1>Árvore genealógica do Tiago</h1>
-<p>Página compartilhável para registrar e apresentar a história da família.</p>
-<div class="nivel"><div class="pessoa">Avô paterno<br><small>a preencher</small></div><div class="pessoa">Avó paterna<br><small>a preencher</small></div><div class="pessoa">Avô materno<br><small>a preencher</small></div><div class="pessoa">Avó materna<br><small>a preencher</small></div></div>
-<div>│</div>
-<div class="nivel"><div class="pessoa">Pai<br><small>a preencher</small></div><div class="pessoa">Mãe<br><small>a preencher</small></div></div>
-<div>│</div>
-<div class="nivel"><div class="pessoa destaque">Tiago</div></div>
-<p><small>Edite o arquivo index.html neste repositório para adicionar nomes, datas, fotos e histórias.</small></p>
-</main></body></html>
+<body>
+<header class="hero"><div>
+<p class="eyebrow">Raízes • Memórias • Família</p>
+<h1>Árvore genealógica<br><em>do Tiago</em></h1>
+<p class="lead">Uma página compartilhável para reunir gerações, preservar histórias e descobrir as raízes que formam esta família.</p>
+<div class="actions"><a class="btn primary" href="#arvore">Explorar a árvore ↓</a><button class="btn" id="share">↗ Compartilhar</button></div>
+<div class="stats"><div class="stat"><b id="total">7</b><span>pessoas</span></div><div class="stat"><b>3</b><span>gerações</span></div><div class="stat"><b>∞</b><span>histórias</span></div></div>
+</div></header>
+<nav class="toolbar" aria-label="Busca e filtros"><div class="toolbar-in">
+<input class="search" id="search" type="search" placeholder="🔎 Buscar por nome ou parentesco…" aria-label="Buscar na árvore">
+<div class="chips" id="chips"><button class="chip" data-filter="todos" aria-pressed="true">Todos</button><button class="chip" data-filter="avos" aria-pressed="false">Avós</button><button class="chip" data-filter="pais" aria-pressed="false">Pais</button><button class="chip" data-filter="tiago" aria-pressed="false">Tiago</button></div>
+</div></nav>
+<main id="arvore">
+<section class="gen" data-gen="avos"><div class="gen-head"><div><h2>🌱 As raízes</h2><p>Avós paternos e maternos</p></div></div><div class="grid" data-grid="avos"></div></section>
+<section class="gen" data-gen="pais"><div class="gen-head"><div><h2>🌿 Os ramos</h2><p>Pai e mãe</p></div></div><div class="grid" data-grid="pais"></div></section>
+<section class="gen" data-gen="tiago"><div class="gen-head"><div><h2>✨ O fruto</h2><p>A geração atual</p></div></div><div class="grid" data-grid="tiago"></div></section>
+<p class="empty" id="empty">Nenhuma pessoa encontrada. Tente outra busca.</p>
+<section class="gen"><div class="gen-head"><div><h2>🕰️ Linha do tempo</h2><p>Marcos para preencher com a família</p></div></div><div class="timeline">
+<div class="event"><b>Origens</b><div>Registre cidades, sobrenomes e histórias dos antepassados.</div></div>
+<div class="event"><b>Encontros</b><div>Adicione casamentos, nascimentos e celebrações importantes.</div></div>
+<div class="event"><b>Hoje</b><div>Conte como a família continua crescendo e se reunindo.</div></div>
+</div></section>
+</main>
+<footer>Feito para compartilhar com a família 💚<br><small>Edite os dados em <code>index.html</code> para adicionar nomes, datas, fotos e histórias.</small></footer>
+<nav class="bottom" aria-label="Navegação rápida"><a href="#arvore"><span>🌳</span>Árvore</a><a href="#search"><span>🔎</span>Buscar</a><a href="#" id="share2"><span>↗</span>Compartilhar</a></nav>
+<dialog id="dialog"><div class="modal"><button class="close" aria-label="Fechar">×</button><div class="avatar" id="mAvatar">T</div><p class="role" id="mRole"></p><h2 id="mName"></h2><p class="note" id="mNote"></p></div></dialog>
+<script>
+const pessoas=[
+{nome:'Avô paterno',papel:'Avô paterno',geracao:'avos',nota:'Nome, datas, cidade e história a preencher.'},
+{nome:'Avó paterna',papel:'Avó paterna',geracao:'avos',nota:'Nome, datas, cidade e história a preencher.'},
+{nome:'Avô materno',papel:'Avô materno',geracao:'avos',nota:'Nome, datas, cidade e história a preencher.'},
+{nome:'Avó materna',papel:'Avó materna',geracao:'avos',nota:'Nome, datas, cidade e história a preencher.'},
+{nome:'Pai',papel:'Pai',geracao:'pais',nota:'Nome, datas, cidade e história a preencher.'},
+{nome:'Mãe',papel:'Mãe',geracao:'pais',nota:'Nome, datas, cidade e história a preencher.'},
+{nome:'Tiago',papel:'Pessoa central',geracao:'tiago',nota:'O ponto de partida desta árvore genealógica.',destaque:true}];
+const grids=document.querySelectorAll('[data-grid]'),dialog=document.querySelector('#dialog');
+function render(){grids.forEach(g=>g.innerHTML='');pessoas.forEach(p=>{const b=document.createElement('button');b.className='card';b.dataset.text=(p.nome+' '+p.papel).toLowerCase();b.innerHTML=`${p.destaque?'<span class="badge">★ Central</span>':''}<div class="avatar">${p.nome[0]}</div><div class="role">${p.papel}</div><h3>${p.nome}</h3><p class="note">${p.nota}</p><small>Toque para ver detalhes →</small>`;b.onclick=()=>{mAvatar.textContent=p.nome[0];mRole.textContent=p.papel;mName.textContent=p.nome;mNote.textContent=p.nota;dialog.showModal()};document.querySelector(`[data-grid="${p.geracao}"]`).append(b)});total.textContent=pessoas.length}
+render();document.querySelector('.close').onclick=()=>dialog.close();dialog.onclick=e=>{if(e.target===dialog)dialog.close()};
+let filtro='todos';function aplicar(){const q=search.value.trim().toLowerCase();let vis=0;document.querySelectorAll('.gen[data-gen]').forEach(s=>{let n=0;s.querySelectorAll('.card').forEach(c=>{const ok=(filtro==='todos'||s.dataset.gen===filtro)&&c.dataset.text.includes(q);c.style.display=ok?'':'none';if(ok)n++});s.style.display=n?'':'none';vis+=n});empty.style.display=vis?'none':'block'}
+search.oninput=aplicar;chips.onclick=e=>{if(!e.target.dataset.filter)return;filtro=e.target.dataset.filter;document.querySelectorAll('.chip').forEach(c=>c.setAttribute('aria-pressed',c===e.target));aplicar()};
+async function compartilhar(e){e.preventDefault();const dados={title:document.title,text:'Conheça a árvore genealógica do Tiago',url:location.href};try{if(navigator.share)await navigator.share(dados);else{await navigator.clipboard.writeText(location.href);alert('Link copiado!')}}catch{}}
+share.onclick=compartilhar;share2.onclick=compartilhar;
+</script>
+</body></html>
