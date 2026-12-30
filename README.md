@@ -1,10 +1,10 @@
 # 🌳 Árvore Genealógica de Tiago Louvize
 
-## 👉 [🌳 ABRIR A ÁRVORE CLICÁVEL](https://tiagolouvize.github.io/arvore-genealogica-tiago/#pedigree)
+## 👉 [🌳 ABRIR A ÁRVORE CLICÁVEL](https://tiagolouvize.github.io/arvore-genealogica-tiago/#arvore-genealogica)
 
-**Toque em um nome no pedigree para abrir a ficha da pessoa.**
+**Toque em um nome na árvore genealógica para abrir a ficha da pessoa.**
 
-- 🌳 **Pedigree clicável** em 5 gerações, com linhas de ligação entre pais e filhos
+- 🌳 **Árvore genealógica clicável** em 6 gerações, com linhas de ligação entre pais e filhos
 - 👆 Ficha individual ao tocar/clicar em cada nome
 - 📱 Visual premium e responsivo, pensado para celular (deslize para ver as gerações)
 - 🇮🇹🇪🇸 Ramo paterno com dados reais: origens italianas e espanholas
@@ -16,7 +16,7 @@
 
 ### Acesso direto
 
-- **Árvore clicável:** https://tiagolouvize.github.io/arvore-genealogica-tiago/#pedigree
+- **Árvore clicável:** https://tiagolouvize.github.io/arvore-genealogica-tiago/#arvore-genealogica
 - **Página inicial:** https://tiagolouvize.github.io/arvore-genealogica-tiago/
 
 Árvore genealógica compartilhável do Tiago, publicada com GitHub Pages.
@@ -37,4 +37,4 @@ Catálogo atualizado em 30/12/2026. Pessoas vivas aparecem apenas com nome e par
 - **Francisco Braz Louvisse e Francisca Gonçalves — casamento (busca em Miracema)** — sem resultado indexado no FamilySearch em 30/12/2026 nas grafias Louvisse/Lovise; [refazer a busca](https://www.familysearch.org/search/record/results?q.givenName=Francisco&q.surname=Louvisse&q.spouseGivenName=Francisca&q.spouseSurname=Gon%C3%A7alves&q.marriagePlace=Miracema%2C%20Rio%20de%20Janeiro%2C%20Brasil&lang=pt) e consultar os [registros civis de Miracema, 1889–1963, no catálogo do FamilySearch](https://www.familysearch.org/pt/search/catalog/3028888?lang=pt&place=Brazil%2C%20Rio%20de%20Janeiro%2C%20Miracema).
 
 
-- **Família de Braz Antonio Lovise (pedigree, fichas e documentos):** https://tiagolouvize.github.io/arvore-genealogica-tiago/familia-braz-antonio.html
+- **Família de Braz Antonio Lovise (Árvore genealógica, fichas e documentos):** https://tiagolouvize.github.io/arvore-genealogica-tiago/familia-braz-antonio.html
