@@ -20,3 +20,18 @@
 - **Página inicial:** https://tiagolouvize.github.io/arvore-genealogica-tiago/
 
 Árvore genealógica compartilhável do Tiago, publicada com GitHub Pages.
+
+## 📄 Documentos e fontes
+
+Catálogo atualizado em 30/12/2026. Pessoas vivas aparecem apenas com nome e parentesco.
+
+### Acervo no Google Drive
+
+- [Pasta “Genealogia família Louvize”](https://drive.google.com/drive/folders/1nVsjVVwgUQWSXEcwUxstIUCHX6uNaBnl) — inclui o arquivo “Catálogo documentação e links — genealogia Louvize.md” e os documentos numerados 01–14 (certidões de nascimento, casamento e óbito, CNH e passaportes de antepassados).
+
+### Registros e buscas por pessoa
+
+- **Braz Antonio Lovise e Gracinda da Conceição** — [casamento no FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3P-7ZQ5?view=explore&groupId=TH-909-76945-12576-39) (grafia “Lourize”, 1943; a imagem estava com restrição de acesso na conferência de 30/12/2026, mesmo com login).
+- **Biagiantonio Lovisi (candidato, não confirmado)** — [nascimento de 1843, Casaletto Spartano, no Portale Antenati](https://antenati.cultura.gov.it/ark:/12657/an_ua781652/LPKWO27) (Nati 1843, segnatura 1045, Archivio di Stato di Salerno).
+- **Chegada pelo vapor Poitou (1878)** — [lista de passageiros do Poitou](https://www.sobrenomesitalianos.com.br/navios-vapores/poitou): viagem Marselha → Rio de Janeiro, 07/11/1878; a visualização da lista exige login no site. Hipótese a conferir, sem confirmação de que a família estava a bordo.
+- **Francisco Braz Louvisse e Francisca Gonçalves — casamento (busca em Miracema)** — sem resultado indexado no FamilySearch em 30/12/2026 nas grafias Louvisse/Lovise; [refazer a busca](https://www.familysearch.org/search/record/results?q.givenName=Francisco&q.surname=Louvisse&q.spouseGivenName=Francisca&q.spouseSurname=Gon%C3%A7alves&q.marriagePlace=Miracema%2C%20Rio%20de%20Janeiro%2C%20Brasil&lang=pt) e consultar os [registros civis de Miracema, 1889–1963, no catálogo do FamilySearch](https://www.familysearch.org/pt/search/catalog/3028888?lang=pt&place=Brazil%2C%20Rio%20de%20Janeiro%2C%20Miracema).
