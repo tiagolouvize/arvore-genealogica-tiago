@@ -216,3 +216,23 @@ footer{padding-bottom:64px!important}
 .legenda .sw.con{background:#b91c1c!important;border:2px solid #fca5a5!important}
 .legenda .sw.fal{background:#e5e7eb!important;border:2px dotted #374151!important}
 </style>
+
+<style>/* Tiago: blur do menu superior após metade dele na rolagem */
+.toolbar{transition:background-color .35s ease,backdrop-filter .35s ease,-webkit-backdrop-filter .35s ease,box-shadow .35s ease,border-color .35s ease!important}
+.toolbar.blur-on{background:rgba(6,32,24,.72)!important;-webkit-backdrop-filter:blur(16px) saturate(140%)!important;backdrop-filter:blur(16px) saturate(140%)!important;box-shadow:0 10px 28px rgba(0,0,0,.38)!important;border-bottom:1px solid rgba(233,212,138,.35)!important}
+.toolbar .toolbar-in{padding:6px 0!important;gap:6px!important}
+.toolbar input.search{height:36px!important;min-height:36px!important;padding:6px 12px!important;font-size:.86rem!important}
+.bottom{left:50%!important;right:auto!important;transform:translateX(-50%)!important;width:fit-content!important;max-width:calc(100vw - 20px)!important;height:auto!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:2px!important;padding:3px 6px calc(3px + env(safe-area-inset-bottom))!important;border-radius:999px!important;bottom:max(8px,env(safe-area-inset-bottom))!important}
+.bottom a,.bottom button{flex:0 1 auto!important;width:auto!important;min-width:0!important;min-height:36px!important;height:auto!important;padding:3px 8px!important;gap:1px!important;font-size:.65rem!important;line-height:1.05!important;white-space:nowrap!important;border-radius:999px!important}
+.bottom a span,.bottom button span{font-size:.92rem!important;line-height:1!important}
+.mast .regua{display:none!important}
+.mast .stats{display:flex!important;justify-content:center!important;align-items:baseline!important;flex-wrap:nowrap!important;gap:4px!important;margin:6px auto 0!important;padding:0!important;border:0!important;background:none!important;box-shadow:none!important}
+.mast .stats .stat{display:inline-flex!important;flex:0 1 auto!important;align-items:baseline!important;gap:4px!important;padding:0!important;margin:0!important;border:0!important;background:none!important;box-shadow:none!important;white-space:nowrap!important;width:auto!important;min-width:0!important}
+</style>
+<script>(function(){var t=document.querySelector('.toolbar');if(!t)return;var tick=false;function upd(){tick=false;var lim=t.offsetTop+t.offsetHeight/2;t.classList.toggle('blur-on',window.scrollY>=lim);}function req(){if(!tick){tick=true;requestAnimationFrame(upd);}}window.addEventListener('scroll',req,{passive:true});window.addEventListener('resize',req);upd();})();</script>
+<style>/* Correção: menu nítido; só a área atrás dele desfoca */
+.toolbar{filter:none!important;isolation:isolate!important;background:transparent!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+.toolbar::before{content:"";position:absolute;inset:0;z-index:0;background:rgba(6,32,24,.55);-webkit-backdrop-filter:blur(0px) saturate(100%);backdrop-filter:blur(0px) saturate(100%);opacity:0;transition:opacity .35s ease,-webkit-backdrop-filter .35s ease,backdrop-filter .35s ease,background-color .35s ease;pointer-events:none}
+.toolbar.blur-on::before{opacity:1;background:rgba(6,32,24,.72);-webkit-backdrop-filter:blur(16px) saturate(140%);backdrop-filter:blur(16px) saturate(140%)}
+.toolbar>*{position:relative!important;z-index:1!important;filter:none!important;-webkit-backdrop-filter:none!important;backdrop-filter:none!important}
+</style>
