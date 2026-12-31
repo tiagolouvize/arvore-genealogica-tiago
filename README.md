@@ -47,3 +47,14 @@ Catálogo atualizado em 30/12/2026. Pessoas vivas aparecem apenas com nome e par
 - **Buscas Morti fechadas sem Francesco Maria** — conferidos os registros de óbitos (**Morti**) de **1844, 1848, 1849, 1863 e 1864** de **Casaletto** e de **Battaglia**, sem encontrar Francesco Maria nesses anos e lugares.
 - **⚠️ Gracinda Nunes Louvize — conflito de data de nascimento** — **08/08/1926 na certidão** × **09/08/1926 no talão**. Conflito registrado e ainda a confirmar; a data principal exibida segue 08/08/1926.
 - Páginas relacionadas: [árvore genealógica](https://tiagolouvize.github.io/arvore-genealogica-tiago/#arvore-genealogica) e [família de Braz Antonio Lovise](https://tiagolouvize.github.io/arvore-genealogica-tiago/familia-braz-antonio.html).
+
+## 🆕 Atualização de 31/12/2026 — processetto (págs. 29–35) e buscas negativas
+
+- **Mãe de Francesco Maria Lovisi:** Rosa Maria Russo, falecida em 20/08/1829.
+- **Francesco Maria Lovisi:** nascimento em 07/05/1813.
+- **Maria Giovanna:** nascimento em 14/05/1813.
+- **Fonte:** processetto de casamento de Francesco Maria e Maria Giovanna, págs. 29–35.
+- **Miracema — busca negativa:** nos índices de casamento de 1915–1919, letras F e L, não consta Francisco/Francisca.
+- **Casaletto — busca negativa:** no índice de 1866–1910, não consta casamento de Biagiantonio.
+
+As datas acima substituem o ano isolado “1813” nas fichas de Francesco Maria e Maria Giovanna, e a mãe de Francesco Maria passa a constar como Rosa Maria Russo († 20/08/1829). Atualizado também em `index.html` e `familia-braz-antonio.html`.
