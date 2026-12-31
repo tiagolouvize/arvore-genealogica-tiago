@@ -194,3 +194,25 @@ footer{padding-bottom:64px!important}
 <style>.mast h1{display:block!important;visibility:visible!important;opacity:1!important}</style>
 <script>(function(){var m=document.querySelector('.mast');if(!m)return;var h=m.querySelector('h1');if(!h){h=document.createElement('h1');var s=m.querySelector('.stat');if(s)m.insertBefore(h,s);else m.appendChild(h);}h.innerHTML='Árvore genealógica <em>Tiago Louvize</em>';})();</script>
 <style>.mast .stat{flex-wrap:nowrap!important;gap:4px!important}.mast .stat>*{flex:0 1 auto!important;white-space:nowrap!important;width:auto!important;min-width:0!important}@media(max-width:640px){.mast .stat span{font-size:8.8px!important;letter-spacing:.04em!important}.mast .stat b{font-size:11px!important}}</style>
+
+<style>/* Tiago: status legíveis — selo sólido, ícone e borda além da cor (WCAG) */
+.pill{display:inline-flex!important;align-items:center!important;gap:4px!important;padding:4px 9px!important;border-radius:999px!important;font-size:.72rem!important;font-weight:800!important;line-height:1.15!important;letter-spacing:.02em!important;opacity:1!important}
+.node.prova .pill,.card.prova .pill{background:#14532d!important;color:#ffffff!important;border:2px solid #4ade80!important}
+.node.prova .pill::before,.card.prova .pill::before{content:"\2713";font-weight:900}
+.node.hipotese .pill,.card.hipotese .pill{background:#facc15!important;color:#422006!important;border:2px dashed #713f12!important}
+.node.hipotese .pill::before,.card.hipotese .pill::before{content:"\25CC";font-weight:900}
+.node.conflito .pill,.card.conflito .pill{background:#b91c1c!important;color:#ffffff!important;border:2px solid #fca5a5!important}
+.node.conflito .pill::before,.card.conflito .pill::before{content:"\26A0";font-weight:900}
+.node.falta .pill,.card.falta .pill{background:#e5e7eb!important;color:#111827!important;border:2px dotted #374151!important}
+.node.falta .pill::before,.card.falta .pill::before{content:"\25CB";font-weight:900}
+.node.central .pill,.card.central .pill{background:#e9d48a!important;color:#2a1d00!important;border:2px solid #ffffff!important}
+.node.central .pill::before,.card.central .pill::before{content:"\2605";font-weight:900}
+.node.prova{border-left:6px solid #22c55e!important}.node.hipotese{border-left:6px dashed #facc15!important}.node.conflito{border-left:6px solid #ef4444!important}.node.falta{border-left:6px dotted #d1d5db!important}.node.central{border-left:6px solid #e9d48a!important}
+.card.prova{border-top:5px solid #22c55e!important}.card.hipotese{border-top:5px dashed #facc15!important}.card.conflito{border-top:5px solid #ef4444!important}.card.falta{border-top:5px dotted #d1d5db!important}.card.central{border-top:5px solid #e9d48a!important}
+.legenda{color:#f8fafc!important;font-weight:600!important}
+.legenda .sw{width:24px!important;height:11px!important;border-radius:3px!important;opacity:1!important;vertical-align:middle!important}
+.legenda .sw.doc{background:#14532d!important;border:2px solid #4ade80!important}
+.legenda .sw.hip{background:#facc15!important;border:2px dashed #713f12!important}
+.legenda .sw.con{background:#b91c1c!important;border:2px solid #fca5a5!important}
+.legenda .sw.fal{background:#e5e7eb!important;border:2px dotted #374151!important}
+</style>
