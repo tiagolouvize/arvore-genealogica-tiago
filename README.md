@@ -58,3 +58,13 @@ Catálogo atualizado em 30/12/2026. Pessoas vivas aparecem apenas com nome e par
 - **Casaletto — busca negativa:** no índice de 1866–1910, não consta casamento de Biagiantonio.
 
 As datas acima substituem o ano isolado “1813” nas fichas de Francesco Maria e Maria Giovanna, e a mãe de Francesco Maria passa a constar como Rosa Maria Russo († 20/08/1829). Atualizado também em `index.html` e `familia-braz-antonio.html`.
+
+
+## 🔎 Atualização de 31/12/2026 — Carmela Angiola, Francesco de 1840 e a lacuna de 1843
+
+- **Carmela Angiola (1836)** é filha de **Francesco Maria Luisi** e **Maria Giovanna Menta**.
+- **Francesco (1840) não é irmão** do candidato Biagiantonio: seus pais são **Domenico** e **Vincenza Granato**; ele sai da lista de irmãos.
+- No **FamilySearch — Casaletto**, as **notificações de 1867** e os **casamentos de 1878** foram conferidos **sem Biagiantonio**.
+- **Maria Luiza (1871)** consta como **não consultável** nessa via; isso não confirma nem exclui o vínculo.
+- **Grafias menores/variantes já registradas:** Louvize, Lourize, Louvisse, Lovise, Lovisi, Luisi e Aloisi. Sozinhas, elas **não fazem a ponte** entre Casaletto e o Brasil.
+- **Lacuna de 1843:** o foco segue sendo o documento-ponte que ligue Biagiantonio Luisi, nascido em 1843 em Casaletto, a Braz Antonio Lovise no Brasil — sem presumir a identidade.
