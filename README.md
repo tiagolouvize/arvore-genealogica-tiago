@@ -7,11 +7,11 @@
 - 🌳 **Árvore genealógica clicável** em 6 gerações, com linhas de ligação entre pais e filhos
 - 👆 Ficha individual ao tocar/clicar em cada nome
 - 📱 Visual premium e responsivo, pensado para celular (deslize para ver as gerações)
-- 🇮🇹🇪🇸 Ramo paterno com dados reais: origens italianas e espanholas
+- 🇮🇹 Ramo paterno com dados reais: origem italiana de Braz Antonio Lovise; a origem de Francisca Gonçalves segue em conflito, espanhola na certidão do filho Edis e natural de Minas Gerais no óbito dela
 - ✍️ **Grafias do sobrenome:** Louvize • Lourize (só no casamento de Braz e Gracinda, em 1943) • Louvisse • Lovise • Lovisi — e Luisi apenas na hipótese não confirmada
-- 👥 Avô **Braz Antonio Lovise**; seus irmãos: **Edir (irmã)** e **Edis (irmão)** — são pessoas diferentes
-- ✅ Thereza Lovisi (1891, Aperibé): relação provada, papel exato a confirmar
-- 🔎 **Biagiantonio Luisi**: hipótese ainda a confirmar (candidato associado a Poitou, 1878); **Baltazar** é a grafia atual e **Balthazar**, a histórica
+- 👥 Avô **Braz Louvize**; seus irmãos: **Edir (irmã)** e **Edis (irmão)** — são pessoas diferentes. **Braz Antonio Lovise** é o tataravô
+- ✅ Thereza Lovisi, nascida em 12/09/1891 e moradora de Aperibé: filha provada de Braz Antonio Lovisi e Maria de Souza Lovisi pelo título eleitoral, irmã de Francisco
+- 🔎 **Biagiantonio Luisi**, nascido em 28/11/1843 em Casaletto: hipótese ainda a confirmar como Braz Antonio Lovise. Na lista original do vapor Poitou, de 07/11/1878, Lovisi Biase tinha 28 anos, idade que não encaixa em 1843 nem em 1846: candidato enfraquecido, não é segundo fato. **Baltazar** é a grafia atual e **Balthazar**, a histórica
 - 💐 Ramo materno a informar em breve, já com lugar reservado na árvore
 
 ### Acesso direto
@@ -31,9 +31,9 @@ Catálogo atualizado em 30/12/2026. Pessoas vivas aparecem apenas com nome e par
 
 ### Registros e buscas por pessoa
 
-- **Braz Antonio Lovise e Gracinda da Conceição** — [casamento no FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3P-7ZQ5?view=explore&groupId=TH-909-76945-12576-39) (grafia “Lourize”, 1943; a imagem estava com restrição de acesso na conferência de 30/12/2026, mesmo com login).
+- **Braz Louvize e Gracinda Nunes Louvize** — [casamento no FamilySearch](https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS3P-7ZQ5?view=explore&groupId=TH-909-76945-12576-39) (casamento em 18/09/1943, grafia “Lourize” só nesse casamento; a imagem estava com restrição de acesso na conferência de 30/12/2026, mesmo com login).
 - **Biagiantonio Luisi (candidato, não confirmado)** — [nascimento de 1843, Casaletto Spartano, no Portale Antenati](https://antenati.cultura.gov.it/ark:/12657/an_ua781652/LPKWO27) (Nati 1843, segnatura 1045, Archivio di Stato di Salerno).
-- **Chegada pelo vapor Poitou (1878)** — [lista de passageiros do Poitou](https://www.sobrenomesitalianos.com.br/navios-vapores/poitou): viagem Marselha → Rio de Janeiro, 07/11/1878; a visualização da lista exige login no site. Hipótese a conferir, sem confirmação de que a família estava a bordo.
+- **Chegada pelo vapor Poitou (1878)** — [lista de passageiros do Poitou](https://www.sobrenomesitalianos.com.br/navios-vapores/poitou): viagem Marselha → Rio de Janeiro, 07/11/1878. Na lista original consta Lovisi Biase, de 28 anos, idade que não encaixa em 1843 nem em 1846: candidato enfraquecido, sem confirmação de que seja da família.
 - **Francisco Braz Louvisse e Francisca Gonçalves — casamento (busca em Miracema)** — sem resultado indexado no FamilySearch em 30/12/2026 nas grafias Louvisse/Lovise; [refazer a busca](https://www.familysearch.org/search/record/results?q.givenName=Francisco&q.surname=Louvisse&q.spouseGivenName=Francisca&q.spouseSurname=Gon%C3%A7alves&q.marriagePlace=Miracema%2C%20Rio%20de%20Janeiro%2C%20Brasil&lang=pt) e consultar os [registros civis de Miracema, 1889–1963, no catálogo do FamilySearch](https://www.familysearch.org/pt/search/catalog/3028888?lang=pt&place=Brazil%2C%20Rio%20de%20Janeiro%2C%20Miracema).
 
 
