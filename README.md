@@ -50,7 +50,7 @@ Catálogo atualizado em 30/12/2026. Pessoas vivas aparecem apenas com nome e par
 
 ## 🆕 Atualização de 31/12/2026 — processetto (págs. 29–35) e buscas negativas
 
-- **Mãe de Francesco Maria Lovisi:** Rosa Maria Russo, falecida em 20/08/1829.
+- **Mãe de Francesco Maria Lovisi:** Rosa Maria Russo, falecida em 20/08/1829. Correção das fichas antigas: as leituras Rosa Menta, Rosa Galgano e Maria Teresa foram substituídas por Rosa Maria Russo († 20/08/1829) em `index.html`, `familia-braz-antonio.html` e neste README.
 - **Francesco Maria Lovisi:** nascimento em 07/05/1813.
 - **Maria Giovanna:** nascimento em 14/05/1813.
 - **Fonte:** processetto de casamento de Francesco Maria e Maria Giovanna, págs. 29–35.
