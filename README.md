@@ -38,3 +38,12 @@ Catálogo atualizado em 30/12/2026. Pessoas vivas aparecem apenas com nome e par
 
 
 - **Família de Braz Antonio Lovise (Árvore genealógica, fichas e documentos):** https://tiagolouvize.github.io/arvore-genealogica-tiago/familia-braz-antonio.html
+
+## 🔎 Atualização de 31/12/2026 — processetto de 1842, óbito de 1865 e buscas Morti
+
+- **Processetto matrimoniale de 1842** — referência incorporada à pesquisa do casamento de **Francesco Maria** e **Maria Giovanna** (1842).
+- **Francesco Antonio** — filho de **Francesco** e de **Maria Giovanna**, falecido em **18/12/1865**.
+- **Francesco Maria já falecido antes de 18/12/1865** — no óbito de Francesco Antonio, Francesco Maria já consta como falecido; portanto, o óbito dele é anterior a 18/12/1865.
+- **Buscas Morti fechadas sem Francesco Maria** — conferidos os registros de óbitos (**Morti**) de **1844, 1848, 1849, 1863 e 1864** de **Casaletto** e de **Battaglia**, sem encontrar Francesco Maria nesses anos e lugares.
+- **⚠️ Gracinda Nunes Louvize — conflito de data de nascimento** — **08/08/1926 na certidão** × **09/08/1926 no talão**. Conflito registrado e ainda a confirmar; a data principal exibida segue 08/08/1926.
+- Páginas relacionadas: [árvore genealógica](https://tiagolouvize.github.io/arvore-genealogica-tiago/#arvore-genealogica) e [família de Braz Antonio Lovise](https://tiagolouvize.github.io/arvore-genealogica-tiago/familia-braz-antonio.html).
