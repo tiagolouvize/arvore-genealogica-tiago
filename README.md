@@ -23,11 +23,11 @@
 
 ## 📄 Documentos e fontes
 
-Catálogo atualizado em 30/12/2026. Pessoas vivas aparecem apenas com nome e parentesco.
+Catálogo atualizado em 31/12/2026. Pessoas vivas aparecem apenas com nome e parentesco.
 
 ### Acervo no Google Drive
 
-- [Pasta “Genealogia família Louvize”](https://drive.google.com/drive/folders/1nVsjVVwgUQWSXEcwUxstIUCHX6uNaBnl) — inclui o arquivo “Catálogo documentação e links — genealogia Louvize.md” e os documentos numerados 01–14 (certidões de nascimento, casamento e óbito, CNH e passaportes de antepassados).
+- [Pasta “Genealogia família Louvize”](https://drive.google.com/drive/folders/1nVsjVVwgUQWSXEcwUxstIUCHX6uNaBnl) — inclui o arquivo “Catálogo documentação e links — genealogia Louvize.md” e os documentos numerados 01–08 (óbito de Braz Antonio Lovise, título eleitoral de Thereza Lovisi, talão e certidão do casamento de Braz e Gracinda, nascimento de Edis Louvisse e óbitos de Braz Louvize e de Francisco Braz Louvisse).
 
 ### Registros e buscas por pessoa
 
@@ -54,8 +54,8 @@ Catálogo atualizado em 30/12/2026. Pessoas vivas aparecem apenas com nome e par
 - **Francesco Maria Lovisi:** nascimento em 07/05/1813.
 - **Maria Giovanna:** nascimento em 14/05/1813.
 - **Fonte:** processetto de casamento de Francesco Maria e Maria Giovanna, págs. 29–35.
-- **Miracema — busca negativa:** nos índices de casamento de 1915–1919, letras F e L, não consta Francisco/Francisca.
-- **Casaletto — busca negativa:** no índice de 1866–1910, não consta casamento de Biagiantonio.
+- **Miracema — busca negativa:** nos índices de casamento de Miracema de 1911–1915 e de julho/1915 a setembro/1919, não consta Francisco/Francisca.
+- **Casaletto — busca negativa:** sem série contínua de casamentos de 1866–1878; notificações de 1867, casamentos de 1876 e 1878 e nascimentos de 1876 e 1878 foram conferidos sem Biagiantonio/Maria Luiza nem Francisco/Theresa, e Thereza, de 12/09/1891, não está nos atos de setembro/outubro de 1891 de Casaletto.
 
 As datas acima substituem o ano isolado “1813” nas fichas de Francesco Maria e Maria Giovanna, e a mãe de Francesco Maria passa a constar como Rosa Maria Russo († 20/08/1829). Atualizado também em `index.html` e `familia-braz-antonio.html`.
 
@@ -65,6 +65,6 @@ As datas acima substituem o ano isolado “1813” nas fichas de Francesco Maria
 - **Carmela Angiola (1836)** é filha de **Francesco Maria Luisi** e **Maria Giovanna Menta**.
 - **Francesco (1840) não é irmão** do candidato Biagiantonio: seus pais são **Domenico** e **Vincenza Granato**; ele sai da lista de irmãos.
 - No **FamilySearch — Casaletto**, as **notificações de 1867** e os **casamentos de 1878** foram conferidos **sem Biagiantonio**.
-- **Maria Luiza (1871)** consta como **não consultável** nessa via; isso não confirma nem exclui o vínculo.
+- O **volume de casamentos de 1871** de Casaletto consta como **não consultável** nessa via; isso não confirma nem exclui o vínculo.
 - **Grafias menores/variantes já registradas:** Louvize, Lourize, Louvisse, Lovise, Lovisi, Luisi e Aloisi. Sozinhas, elas **não fazem a ponte** entre Casaletto e o Brasil.
 - **Lacuna de 1843:** o foco segue sendo o documento-ponte que ligue Biagiantonio Luisi, nascido em 1843 em Casaletto, a Braz Antonio Lovise no Brasil — sem presumir a identidade.
