@@ -23,7 +23,7 @@
 
 ## 📄 Documentos e fontes
 
-Catálogo atualizado em 31/12/2026. Pessoas vivas aparecem apenas com nome e parentesco.
+Catálogo atualizado em 01/01/2027. Pessoas vivas aparecem apenas com nome e parentesco.
 
 ### Acervo no Google Drive
 
@@ -68,3 +68,11 @@ As datas acima substituem o ano isolado “1813” nas fichas de Francesco Maria
 - O **volume de casamentos de 1871** de Casaletto consta como **não consultável** nessa via; isso não confirma nem exclui o vínculo.
 - **Grafias menores/variantes já registradas:** Louvize, Lourize, Louvisse, Lovise, Lovisi, Luisi e Aloisi. Sozinhas, elas **não fazem a ponte** entre Casaletto e o Brasil.
 - **Lacuna de 1843:** o foco segue sendo o documento-ponte que ligue Biagiantonio Luisi, nascido em 1843 em Casaletto, a Braz Antonio Lovise no Brasil — sem presumir a identidade.
+
+## 🔎 Atualização de 01/01/2027 — Antenati 1842 reconferido e buscas negativas no Brasil
+
+- **Casamento de 1842 reconferido:** os dois links do Antenati do casamento de Francesco Maria Lovisi com Maria Giovanna Menta, em 29/05/1842, abrem o mesmo casamento em Casaletto Spartano — índice como nº 5 e ato como nº de ordem 4, com nomes, data, local e pais Giuseppe Lovisi e Pasquale Menta coincidentes.
+- **FamilySearch Brasil:** sem casamento de Braz Antonio Lovise com Maria Luiza ou Maria de Souza em 1866–1891 no Rio de Janeiro, nem nascimento/batismo de Francisco (c. 1878) ou de Thereza Lovisi (12/09/1891) nos índices; Pádua e Aperibé não aparecem na navegação dessa coleção. Zero de índice não prova ausência.
+- **Nascimento de Braz Louvize (08/05/1915 declarado):** não encontrado nas circunscrições do Rio varridas para maio/1915, só homônimos, nem indexado inclusive como registro tardio de 1915 a 1930 nas grafias Louvize, Louvise e Louvisse, embora as irmãs Maria (1928) e Anita (1927) estejam indexadas com os mesmos pais. Miracema tem índices de nascimento de out/1914 a jun/1930, mas a imagem do índice de out/1914 a dez/1915 está restrita on-line; os índices de casamento de Miracema têm lacuna de out/1911 a set/1913. Certidão segue não localizada: restam registro tardio não indexado, outro município/distrito, data ou local divergentes, ou grafia muito divergente.
+- **Pista descartada:** casamento em Miracema em maio/1912 não é de Francisco Braz Louvize com Francisca Gonçalves — o índice traz Francisco Dias de Souza. O casamento Francisco–Francisca segue não localizado.
+- **Hipótese segue hipótese:** Biagiantonio Luisi (28/11/1843, Casaletto Spartano) continua candidato a Braz Antonio Lovise, sem documento-ponte; Lourize só no casamento de Braz e Gracinda em 1943; Edis e Edir são pessoas diferentes.
